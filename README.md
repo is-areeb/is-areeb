@@ -1,6 +1,17 @@
+<p align="center">
+  <img src="./Areeb%E2%80%99s%20Developer%20Mountain%20Workspace.png" alt="Areeb's Developer Banner" width="100%">
+</p>
+
 # Hi, I'm Areeb! 👋
 
 🎓 Computer Science Student | Aspiring Developer
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 I'm a Computer Science student interested in development, programming, and building practical applications. I enjoy learning new technologies, strengthening my programming fundamentals, and turning ideas into working projects.
 
